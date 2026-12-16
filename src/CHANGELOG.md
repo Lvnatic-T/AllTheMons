@@ -1,11 +1,11 @@
 ## v5.1 Changelog:
 ## Compatible with Cobblemon 1.8.3+
-- Removed Fearow animations since Cobblemon added better ones
 ## Official Curseforge release
 - AllTheMons is now officially uploaded on Curseforge!
-- With the official Curse release the **license** also changed, more on that at the end of this changelog
+- With the official release the **license** also changed, more on that at the end of this changelog
 - No more shady people reuploading it who might infect it with malware or made other secret changes, you can now get it from your trusty lil friend Lvnatic!
 ## Additions:
+- Added animations to Lokix _(by Skieye)_
 - Added Tatsugiri & Chesnaught animations
 - Added all Castform forms! _(model by Mushmellow!)_
 - Added herd/alpha spawns & alpha eyes to Frigibax & Baxcalibur
@@ -23,6 +23,7 @@
 - Fixed Pecharunt not having the usual drops
 - Lots of smaller file cleanups - again, as always
 - Added an Alphas & Herds tab to our [spawn spreadsheet](https://drive.google.com/drive/u/0/folders/1z8Aw5CXDzHxmQFOLSItMGiAtn2KDOz_b)
+- Removed Fearow animations since Cobblemon added better ones
 - Fixed Hoopa not being able to spawn since Cobblemon removed the End City preset
 - Reorganized lots of files, drops are now separated from additions & found under `/data/cobblemon_drops`
 ## License Update:
