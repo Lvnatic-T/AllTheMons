@@ -1,46 +1,4 @@
 {
   "target": "cobblemon:kyogre",
-  "implemented": true,
-  "baseScale": 1,
-  "hitbox": {
-    "width": 6,
-    "height": 3,
-    "fixed": false
-  },
-  "behaviour": {
-    "moving": {
-      "canLook": true,
-      "walk": {
-        "walkSpeed": 0.2,
-        "canWalk": true,
-        "avoidsLand": false
-      },
-      "swim": {
-        "swimSpeed": 1.2,
-        "canSwimInWater": true,
-        "canBreatheUnderwater": true
-      },
-      "canFly": true
-    }
-  },
-  "riding": {
-    "behaviours": {
-      "LIQUID": {
-        "key": "cobblemon:liquid/dolphin",
-        "rideSounds": [],
-        "stats": {
-          "ACCELERATION": "55-85",
-          "JUMP": "30-65",
-          "SKILL": "10-40",
-          "SPEED": "55-85",
-          "STAMINA": "80-135"
-        }
-      }
-    },
-    "seats": [
-      {
-        "locator": "seat_1"
-      }
-    ]
-  }
+  "implemented": true
 }

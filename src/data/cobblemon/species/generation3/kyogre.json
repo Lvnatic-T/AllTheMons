@@ -44,10 +44,10 @@
   "catchRate": 3,
   "eggCycles": 120,
   "baseFriendship": 0,
-  "baseScale": 1,
+  "baseScale": 1.5,
   "hitbox": {
-    "width": 1,
-    "height": 1,
+    "width": 3.2,
+    "height": 1.75,
     "fixed": false
   },
   "drops": {
@@ -208,18 +208,12 @@
       },
       "baseExperienceYield": 385,
       "dynamaxBlocked": true,
-      "evolutions": [
-        {
-          "id": "kyogre-primal_kyogre",
-          "variant": "item_interact",
-          "result": "kyogre reversion_state=standard",
-          "consumeHeldItem": false,
-          "learnableMoves": [],
-          "requirements": [],
-          "requiredContext": "minecraft:heart_of_the_sea"
-        }
-      ],
-      "battleOnly": true,
+      "baseScale": 1.9,
+      "hitbox": {
+        "width": 3.2,
+        "height": 1.75,
+        "fixed": false
+      },
       "behaviour": {
         "moving": {
           "walk": {
@@ -241,7 +235,104 @@
         "herd": {
           "maxSize": 4
         }
-      }
+      },
+      "riding": {
+        "behaviours": {
+          "AIR": {
+            "key": "cobblemon:air/bird",
+            "rideSounds": [
+              {
+                "muffleEnabled": true,
+                "pitchExpr": "math.max(1.0 ,0.2 + math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2))",
+                "playForNonPassengers": false,
+                "playForPassengers": true,
+                "soundLocation": "cobblemon:ride.loop.wind.stereo",
+                "volumeExpr": "math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2)"
+              },
+              {
+                "muffleEnabled": true,
+                "pitchExpr": "math.max(1.0 ,0.2 + math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2))",
+                "playForNonPassengers": true,
+                "playForPassengers": false,
+                "soundLocation": "cobblemon:ride.loop.wind.mono",
+                "volumeExpr": "math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2)"
+              }
+            ],
+            "stats": {
+              "ACCELERATION": "95-120",
+              "JUMP": "45-65",
+              "SKILL": "50-70",
+              "SPEED": "40-60",
+              "STAMINA": "1-1"
+            }
+          },
+          "LIQUID": {
+            "key": "cobblemon:liquid/dolphin",
+            "rideSounds": [],
+            "stats": {
+              "ACCELERATION": "75-115",
+              "JUMP": "50-85",
+              "SKILL": "30-60",
+              "SPEED": "70-100",
+              "STAMINA": "100-155"
+            }
+          },
+          "LAND": {
+            "key": "cobblemon:land/horse",
+            "rideSounds": [],
+            "stats": {
+              "ACCELERATION": "5-10",
+              "JUMP": "50-60",
+              "SKILL": "10-20",
+              "SPEED": "30-40",
+              "STAMINA": "50-60"
+            }
+          }
+        },
+        "seats": [
+          {
+            "locator": "seat_1"
+          },
+          {
+            "locator": "seat_2"
+          },
+          {
+            "locator": "seat_3"
+          },
+          {
+            "locator": "seat_4"
+          },
+          {
+            "locator": "seat_5"
+          },
+          {
+            "locator": "seat_6"
+          },
+          {
+            "locator": "seat_7"
+          },
+          {
+            "locator": "seat_8"
+          },
+          {
+            "locator": "seat_9"
+          },
+          {
+            "locator": "seat_10"
+          }
+        ]
+      },
+      "evolutions": [
+        {
+          "id": "kyogre-primal_kyogre",
+          "variant": "item_interact",
+          "result": "kyogre reversion_state=standard",
+          "consumeHeldItem": false,
+          "learnableMoves": [],
+          "requirements": [],
+          "requiredContext": "minecraft:heart_of_the_sea"
+        }
+      ]
     }
   ],
   "behaviour": {
@@ -275,5 +366,73 @@
       "drowsyChance": 0.0333,
       "rouseChance": 0.0042
     }
+  },
+  "riding": {
+    "behaviours": {
+      "AIR": {
+        "key": "cobblemon:air/bird",
+        "rideSounds": [
+          {
+            "muffleEnabled": true,
+            "pitchExpr": "math.max(1.0 ,0.2 + math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2))",
+            "playForNonPassengers": false,
+            "playForPassengers": true,
+            "soundLocation": "cobblemon:ride.loop.wind.stereo",
+            "volumeExpr": "math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2)"
+          },
+          {
+            "muffleEnabled": true,
+            "pitchExpr": "math.max(1.0 ,0.2 + math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2))",
+            "playForNonPassengers": true,
+            "playForPassengers": false,
+            "soundLocation": "cobblemon:ride.loop.wind.mono",
+            "volumeExpr": "math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2)"
+          }
+        ],
+        "stats": {
+          "ACCELERATION": "75-100",
+          "JUMP": "25-45",
+          "SKILL": "30-50",
+          "SPEED": "20-40",
+          "STAMINA": "1-1"
+        }
+      },
+      "LIQUID": {
+        "key": "cobblemon:liquid/dolphin",
+        "rideSounds": [],
+        "stats": {
+          "ACCELERATION": "55-85",
+          "JUMP": "30-65",
+          "SKILL": "10-40",
+          "SPEED": "55-85",
+          "STAMINA": "80-135"
+        }
+      },
+      "LAND": {
+        "key": "cobblemon:land/horse",
+        "rideSounds": [],
+        "stats": {
+          "ACCELERATION": "5-10",
+          "JUMP": "40-50",
+          "SKILL": "10-20",
+          "SPEED": "20-30",
+          "STAMINA": "50-60"
+        }
+      }
+    },
+    "seats": [
+      {
+        "locator": "seat_1"
+      },
+      {
+        "locator": "seat_2"
+      },
+      {
+        "locator": "seat_3"
+      },
+      {
+        "locator": "seat_4"
+      }
+    ]
   }
 }

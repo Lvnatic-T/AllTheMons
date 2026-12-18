@@ -5,7 +5,7 @@
 - With the official release the **license** also changed, more on that at the end of this changelog
 - No more shady people reuploading it who might infect it with malware or made other secret changes, you can now get it from your trusty lil friend Lvnatic!
 ## Additions:
-- Added animations to Lokix _(by Skieye)_
+- Added Lokix animations _(by Skieye!)_
 - Added Tatsugiri & Chesnaught animations
 - Added all Castform forms! _(model by Mushmellow!)_
 - Added herd/alpha spawns & alpha eyes to Frigibax & Baxcalibur
@@ -17,6 +17,7 @@
 - Updated Koraidon animations & model _(by Ya Hrim!)_
 - Updated Volcanion animations & model _(by Ya Hrim!)_
 - Updated Kyurem animations, model & textures (all forms)
+- Updated Kyogre animations, model & textures _(by Quinn!)_
 - Updated Frigibax & Baxcalibur animations, model & textures
 - Updated Espurr, Hawlucha, Infernape, Meowstic, Politoed & Vaporeon animations
 ## Miscellaneous, Backend & Fixes:

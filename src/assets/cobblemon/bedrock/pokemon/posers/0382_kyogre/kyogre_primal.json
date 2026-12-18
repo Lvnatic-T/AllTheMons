@@ -1,0 +1,88 @@
+{
+  "portraitScale": 0.8,
+  "portraitTranslation": [-0.72, 0.36, 0],
+  "profileScale": 0.45,
+  "profileTranslation": [-0.34, 0.65, 0],
+  "rootBone": "kyogre_primal",
+  "firstPersonCameraOffset": {
+    "seat_1": [0, 0.5, 0],
+    "seat_2": [0, 0.5, 0],
+    "seat_3": [0, 0.5, 0],
+    "seat_4": [0, 0.5, 0],
+    "seat_5": [0, 0.5, 0],
+    "seat_6": [0, 0.5, 0],
+    "seat_7": [0, 0.5, 0],
+    "seat_8": [0, 0.5, 0],
+    "seat_9": [0, 0.5, 0],
+    "seat_10": [0, 0.5, 0]
+  },
+  "thirdPersonCameraOffset": {
+    "seat_1": [0, 0.5, 0],
+    "seat_1_reverse": [0, 0.5, 0]
+  },
+  "thirdPersonCameraOffsetNoViewBobbing": {
+    "seat_1": [0, 0.5, 0],
+    "seat_1_reverse": [0, 0.5, 0]
+  },
+  "animations": {
+    "cry": "q.bedrock_stateful('kyogre_primal', 'cry')",
+    "recoil": "q.bedrock_stateful('kyogre_primal', 'recoil')",
+    "special": "q.bedrock_primary('kyogre_primal', 'special', q.curve('one'))",
+    "status": "q.bedrock_primary('kyogre_primal', 'status', q.curve('one'))",
+    "originpulse": "q.bedrock_primary('kyogre_primal', 'originpulse', q.curve('one'))",
+    "faint": "q.bedrock_primary('kyogre', 'faint', q.curve('symmetrical_wide'))"
+  },
+  "poses": {
+    "standing": {
+      "poseTypes": ["STAND", "NONE", "PORTRAIT", "PROFILE", "FLOAT"],
+      "isBattle": false,
+      "condition": "!q.in_air",
+      "animations": ["q.bedrock('kyogre_primal', 'ground_idle')",
+        {
+          "condition": "q.is_ridden && q.has_entity",
+          "animation": "q.bedrock('kyogre_primal', 'ride_water_swim')"
+        }
+      ],
+      "quirks": ["q.bedrock_quirk('kyogre_primal', 'blink')", "q.bedrock_quirk('kyogre_primal', 'quirk')"]
+    },
+    "battle-standing": {
+      "poseTypes": ["STAND"],
+      "isBattle": true,
+      "animations": ["q.bedrock('kyogre_primal', 'battle_idle')"],
+      "quirks": ["q.bedrock_quirk('kyogre_primal', 'blink')"],
+      "namedAnimations": {
+        "cry": "q.bedrock_primary('kyogre_primal', 'battle_cry', q.curve('symmetrical_wide'))"
+      }
+    },
+    "walking": {
+      "poseTypes": ["WALK", "SWIM"],
+      "condition": "!q.in_air",
+      "animations": ["q.bedrock('kyogre_primal', 'ground_walk')",
+        {
+          "condition": "q.is_ridden && q.has_entity",
+          "animation": "q.bedrock('kyogre_primal', 'ride_water_swim')"
+        }
+      ],
+      "quirks": ["q.bedrock_quirk('kyogre_primal', 'blink')"]
+    },
+    "sleep": {
+      "poseTypes": ["SLEEP"],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('dummy', 'cry')"
+      },
+      "animations": ["q.bedrock('kyogre_primal', 'sleep')"]
+    },
+    "jump": {
+      "poseTypes": ["STAND", "WALK", "FLOAT", "SWIM"],
+      "isBattle": false,
+      "isTouchingWater": false,
+      "condition": "q.in_air && q.is_ridden",
+      "transformTicks": 5,
+      "transformToTicks": 2,
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('kyogre_primal', 'ride_jump')"
+      ]
+    }
+  }
+}

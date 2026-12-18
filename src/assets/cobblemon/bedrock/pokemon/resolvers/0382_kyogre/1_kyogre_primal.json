@@ -4,43 +4,41 @@
   "variations": [
     {
       "aspects": ["primal"],
-      "poser": "cobblemon:kyogreprimal",
-      "model": "cobblemon:kyogreprimal.geo",
-      "texture": "cobblemon:textures/pokemon/0382_kyogre/kyogreprimal.png",
+      "poser": "cobblemon:kyogre_primal",
+      "model": "cobblemon:kyogre_primal.geo",
+      "texture": "cobblemon:textures/pokemon/0382_kyogre/kyogre_primal.png",
       "layers": [
-                   {
-                      "name": "kyogreprimal_line",
-                      "emissive": true,
-                      "translucent": true,
-                      "texture":"cobblemon:textures/pokemon/0382_kyogre/kyogreprimal_line.png"
-                  },
-                  {
-                   "name": "emissive",
-                   "emissive": true,
-                   "translucent": true,
-                   "texture":"cobblemon:textures/pokemon/0382_kyogre/kyogreprimal_emissive.png"
-                              }
-    ]
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/0382_kyogre/kyogre_primal_emissive.png",
+          "emissive": true,
+          "translucent": true,
+          "translucent_cull": true
+        }
+      ]
     },
     {
-     "aspects": [
-       "shiny","primal"
-     ],
-     "texture": "cobblemon:textures/pokemon/0382_kyogre/kyogreprimal_shiny.png",
-     "layers": [
-       {
- "name": "kyogreprimal_line",
- "emissive": true,
- "translucent": true,
- "texture":"cobblemon:textures/pokemon/0382_kyogre/kyogreprimal_line_shiny.png"
-      },
-      {
-       "name": "emissive",
-       "emissive": true,
-       "translucent": true,
-       "texture":"cobblemon:textures/pokemon/0382_kyogre/kyogreprimal_emissive_shiny.png"
-                  }
- ]
-   }
+      "aspects": ["primal", "shiny"],
+      "texture": "cobblemon:textures/pokemon/0382_kyogre/kyogre_primal_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/0382_kyogre/kyogre_primal_emissive_shiny.png",
+          "emissive": true,
+          "translucent": true,
+          "translucent_cull": true
+        }
+      ]
+    },
+    {
+      "aspects": ["primal", "alpha_eyes"],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/0382_kyogre/kyogre_primal_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
   ]
- }
+}
